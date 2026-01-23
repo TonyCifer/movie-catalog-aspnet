@@ -2,6 +2,10 @@
 
 A full-stack movie catalog application built with ASP.NET Core MVC, MongoDB, and JWT authentication. Features complete CRUD functionality, user authentication, RESTful API endpoints, and comprehensive unit testing.
 
+## Demo
+
+![App Demo](./demo.gif)
+
 ## Features
 
 - [x] **Create** - Add new movies with validation
